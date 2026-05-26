@@ -1,0 +1,14 @@
+C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\bin\Debug\net10.0\evaluaciont2.exe
+C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\bin\Debug\net10.0\evaluaciont2.deps.json
+C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\bin\Debug\net10.0\evaluaciont2.runtimeconfig.json
+C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\bin\Debug\net10.0\evaluaciont2.dll
+C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\bin\Debug\net10.0\evaluaciont2.pdb
+C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\obj\Debug\net10.0\evaluaciont2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\obj\Debug\net10.0\evaluaciont2.AssemblyInfoInputs.cache
+C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\obj\Debug\net10.0\evaluaciont2.AssemblyInfo.cs
+C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\obj\Debug\net10.0\evaluaciont2.csproj.CoreCompileInputs.cache
+C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\obj\Debug\net10.0\evaluaciont2.dll
+C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\obj\Debug\net10.0\refint\evaluaciont2.dll
+C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\obj\Debug\net10.0\evaluaciont2.pdb
+C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\obj\Debug\net10.0\evaluaciont2.genruntimeconfig.cache
+C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\obj\Debug\net10.0\ref\evaluaciont2.dll
