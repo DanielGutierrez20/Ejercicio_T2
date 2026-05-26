@@ -79,13 +79,28 @@ public class Program
             {
                 listaNotas += ", ";
             }
-
-            //CALCULAMOS EL PROMEDIO
-            double promedio = 0.0;
-            CalcularEstadisticas(sumaNotas, cantNotas, ref promedio, ref notaMaxima, ref notaMinima);
-            double desaprobados = cantNotas - aprobados;
-            double pctAprobados = (aprobados / cantNotas) * 100;
-            double pctDesaprobados = (desaprobados / cantNotas) * 100;
         }  
+        //CALCULAMOS EL PROMEDIO
+        double promedio = 0.0;
+        CalcularEstadisticas(sumaNotas, cantNotas, ref promedio, ref notaMaxima, ref notaMinima);
+        double desaprobados = cantNotas - aprobados;
+        double pctAprobados = (aprobados / cantNotas) * 100;
+        double pctDesaprobados = (desaprobados / cantNotas) * 100;
+
+        //Imprimimos el reporte del Salón
+        Console.WriteLine("\n--- Reporte del Salón ---");
+        Console.WriteLine($"Notas ingresadas: [{listaNotas}]");
+        Console.WriteLine($"Promedio      : {promedio:F2}");
+        Console.WriteLine($"Nota máxima   : {notaMaxima}");
+        Console.WriteLine($"Nota mínima   : {notaMinima}");
+        Console.WriteLine();
+        Console.WriteLine($"Aprobados     : {aprobados} ({pctAprobados:F2}%)");
+        Console.WriteLine($"Desaprobados  : {desaprobados} ({pctDesaprobados:F2}%)");
+
+        // Alerta si los desaprobados superan el 75%
+        if (pctDesaprobados > 75.0)
+        {
+            Console.WriteLine("\n¡ALERTA!: Más del 75% del salón ha desaprobado.");
+        }
     }  
 }
