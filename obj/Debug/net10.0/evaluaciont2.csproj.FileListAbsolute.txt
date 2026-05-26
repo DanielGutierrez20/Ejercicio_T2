@@ -12,3 +12,4 @@ C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\obj\Debug\net10.0\refint\eval
 C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\obj\Debug\net10.0\evaluaciont2.pdb
 C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\obj\Debug\net10.0\evaluaciont2.genruntimeconfig.cache
 C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\obj\Debug\net10.0\ref\evaluaciont2.dll
+C:\Users\Docente\Desktop\EvaluacionT2\evaluaciont2\obj\Debug\net10.0\evaluaciont2.sourcelink.json

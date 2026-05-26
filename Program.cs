@@ -13,5 +13,11 @@ public class Program
             Console.Write("Cantidad inválida. Ingresa un número mayor a 0: ");
             cantNotas = int.Parse(Console.ReadLine());
         }
+        //acumuladores
+        double sumaNotas = 0;
+        double notaMaxima = -1;
+        double notaMinima = 21;
+        double aprobados = 0;
+        string listaNotas = "";
     }    
 }
