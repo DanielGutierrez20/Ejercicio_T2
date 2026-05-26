@@ -79,6 +79,13 @@ public class Program
             {
                 listaNotas += ", ";
             }
+
+            //CALCULAMOS EL PROMEDIO
+            double promedio = 0.0;
+            CalcularEstadisticas(sumaNotas, cantNotas, ref promedio, ref notaMaxima, ref notaMinima);
+            double desaprobados = cantNotas - aprobados;
+            double pctAprobados = (aprobados / cantNotas) * 100;
+            double pctDesaprobados = (desaprobados / cantNotas) * 100;
         }  
     }  
 }
