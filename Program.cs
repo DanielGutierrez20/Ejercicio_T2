@@ -2,6 +2,23 @@
 using System.Diagnostics.CodeAnalysis;
 public class Program
 {
+    //PARAMETRO
+   static void CalcularEstadisticas(double suma, double totalNotas, ref double prom, ref double max, ref double min)
+   {
+       prom = suma / totalNotas;
+   }
+   //FUNCION
+   static bool EsAprobado(double nota)
+   {
+       if (nota >= 12)
+       {
+           return true;
+       }
+       else
+       {
+           return false;
+       }
+   }
 	public static void Main()
 	{
         //PEDIMOS LA CANTIDAD DE NOTAS
@@ -40,6 +57,28 @@ public class Program
             }       
         //ACUMULAMOS LA SUMA
         sumaNotas += notaValida;
+                    //COMPARAMOS LAS NOTAS MAXIMAS Y MINIMAS
+            if (notaValida > notaMaxima)
+            {
+                notaMaxima = notaValida;
+            }
+            if (notaValida < notaMinima)
+            {
+                notaMinima = notaValida;
+            }
+
+            //VALIDAMOS CON LA FUNCION PARA VER SI ESTÁ APROBADO
+            if (EsAprobado(notaValida))
+            {
+                aprobados++;
+            }
+
+            //GUARDAMOS LA NOTA EN EL STRING
+            listaNotas += notaValida;
+            if (i < cantNotas)
+            {
+                listaNotas += ", ";
+            }
         }  
     }  
 }
